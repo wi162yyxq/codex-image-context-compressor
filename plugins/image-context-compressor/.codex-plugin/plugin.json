@@ -1,0 +1,35 @@
+{
+  "name": "image-context-compressor",
+  "version": "0.2.1",
+  "description": "Compress local images before Codex adds them to conversation context.",
+  "skills": "./skills",
+  "hooks": {
+    "hooks": {
+      "PreToolUse": [
+        {
+          "matcher": "^view_image$",
+          "hooks": [
+            {
+              "type": "command",
+              "command": "sh \"${PLUGIN_ROOT}/hooks/run_hook.sh\"",
+              "commandWindows": "powershell.exe -NoProfile -NonInteractive -ExecutionPolicy Bypass -File \"${PLUGIN_ROOT}\\hooks\\run_hook.ps1\"",
+              "timeout": 60,
+              "statusMessage": "Compressing image for context"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "requires_local_executor": true,
+  "interface": {
+    "displayName": "Image Context Compressor",
+    "shortDescription": "High-quality image context",
+    "longDescription": "Intercepts Codex view_image calls, creates a high-quality WebP copy with Pillow, and keeps original images and text history unchanged.",
+    "developerName": "Image Context Compressor contributors",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Image preprocessing"
+    ]
+  }
+}

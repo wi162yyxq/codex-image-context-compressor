@@ -1,0 +1,19 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "image-context-compressor",
+  "version": "0.2.1",
+  "description": "Compress local images before Codex adds them to conversation context.",
+  "homepage": "https://github.com/wi162yyxq/codex-image-context-compressor",
+  "repository": "https://github.com/wi162yyxq/codex-image-context-compressor",
+  "author": {
+    "name": "Image Context Compressor contributors"
+  },
+  "license": "MIT",
+  "keywords": [
+    "codex",
+    "plugin",
+    "images",
+    "context",
+    "webp"
+  ]
+}

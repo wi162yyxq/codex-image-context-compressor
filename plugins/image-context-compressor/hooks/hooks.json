@@ -1,0 +1,19 @@
+{
+  "description": "Compress images immediately before Codex reads them into context.",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "^view_image$",
+        "hooks": [
+          {
+            "type": "command",
+              "command": "sh \"${PLUGIN_ROOT}/hooks/run_hook.sh\"",
+              "commandWindows": "powershell.exe -NoProfile -NonInteractive -ExecutionPolicy Bypass -File \"${PLUGIN_ROOT}\\hooks\\run_hook.ps1\"",
+            "timeout": 60,
+            "statusMessage": "Compressing image for context"
+          }
+        ]
+      }
+    ]
+  }
+}
