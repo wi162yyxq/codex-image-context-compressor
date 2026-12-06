@@ -22,7 +22,7 @@ except Exception as exc:  # Pillow is optional so the hook can fall back safely.
     raise SystemExit(0)
 
 
-SCRIPT_VERSION = "0.2.1"
+SCRIPT_VERSION = "0.2.2"
 CACHE_SCHEMA = "webp-q92-v1"
 DEFAULT_MIN_BYTES = 64 * 1024
 DEFAULT_MAX_SIDE = 4096

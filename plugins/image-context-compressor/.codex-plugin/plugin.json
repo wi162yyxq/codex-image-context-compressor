@@ -1,6 +1,6 @@
 {
   "name": "image-context-compressor",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "description": "Compress local images before Codex adds them to conversation context.",
   "skills": "./skills",
   "hooks": {

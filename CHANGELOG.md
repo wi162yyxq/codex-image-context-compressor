@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.2.2
+
+- Prefer the active `python` executable on Windows before trying the `py`
+  launcher.
+- Fixed GitHub Actions on Windows where `py.exe` existed without Pillow.
+
 ## 0.2.1
 
 - Added raw-byte hook transport for Unicode paths on Windows.

@@ -30,8 +30,8 @@ try {
         }
     }
     $launchers += @(
-        @{ Command = "py.exe"; Prefix = @("-3") },
         @{ Command = "python.exe"; Prefix = @() },
+        @{ Command = "py.exe"; Prefix = @("-3") },
         @{ Command = "python3.exe"; Prefix = @() }
     )
 
