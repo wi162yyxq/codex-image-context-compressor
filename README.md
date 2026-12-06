@@ -2,6 +2,8 @@
 
 [![CI](https://github.com/wi162yyxq/codex-image-context-compressor/actions/workflows/ci.yml/badge.svg)](https://github.com/wi162yyxq/codex-image-context-compressor/actions/workflows/ci.yml)
 
+[简体中文](README.zh-CN.md) | **English**
+
 A local Codex plugin that replaces large image files with high-quality WebP
 copies immediately before `view_image` adds them to conversation context.
 
